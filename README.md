@@ -4,7 +4,7 @@ Proyecto hecho en Argentina, como trabajo integrador de la Diplomatura Universit
 
 Autores: David Puerta, Catalina Cacace, Jose Reyes Valera, Jean Carlos Perez y Brisa Galanti.
 
-![Figura 1](docs/figuras/figura1_coberturas_y_conservacion.webp)
+![Figura 1: coberturas del suelo 2024–2025 y zonas más probables de conservación del tabaquillo](docs/figuras/figura1_coberturas_y_conservacion.webp)
 
 ## Resumen
 
