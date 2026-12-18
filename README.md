@@ -2,7 +2,7 @@
 
 Proyecto hecho en Argentina, como trabajo integrador de la Diplomatura Universitaria en Geomática Aplicada 2026 del Instituto de Altos Estudios Espaciales Mario Gulich (UNC–CONAE), Córdoba. Presentado en las II Jornadas de experiencias colaborativas en geomática aplicada.
 
-Autores: David Puerta, Catalina Cacace, Jose Reyes Valera, Jean Carlos Perez y Brisa Galanti.
+Autores: David Puerta, [Catalina Cacace](https://github.com/catalinacacace), [Jose Reyes Valera](https://github.com/josereyesvalera), Jean Carlos Perez y Brisa Galanti.
 
 ![Figura 1: coberturas del suelo 2024–2025 y zonas más probables de conservación del tabaquillo](docs/figuras/figura1_coberturas_y_conservacion.webp)
 
