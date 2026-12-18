@@ -64,7 +64,7 @@ La referencia sale de fotointerpretación, no de campo, y hay pocos polígonos d
 
 ## Conclusiones
 
-El mapa de coberturas 2024–2025 actualiza la cartografía de la reserva. Frente a IDECOR (61 % de acuerdo) y Cingolani et al. (2022) detecta más leñosas, aunque en sentido amplio, y sobreestima la clase plantación. El hábitat leñoso de tabaquillo se concentra en diez núcleos, la mayoría en el faldeo oriental y el extremo sur; T1, T2 y T3 son los prioritarios para conservar. Las 9240 ha de pastizales y suelos erosionados contiguas a esos parches son los sitios más aptos para restaurar y reforestar con tabaquillo.
+El mapa de coberturas 2024–2025, obtenido con Random Forest (exactitud global de 85,4 % y kappa de 0,82), actualiza la cartografía de la reserva. Frente a IDECOR (61 % de acuerdo) y Cingolani et al. (2022) detecta más leñosas, aunque en sentido amplio, y sobreestima la clase plantación. El hábitat leñoso de tabaquillo se concentra en diez núcleos, la mayoría en el faldeo oriental y el extremo sur; T1, T2 y T3 son los prioritarios para conservar. Las 9240 ha de pastizales y suelos erosionados contiguas a esos parches son los sitios más aptos para restaurar y reforestar con tabaquillo.
 
 Se recomienda proteger los núcleos T1–T10 del ganado y del fuego, reforestar junto a T1 y T3 con plantines de semilla local, controlar los pinos que lindan con T2, T4, T6 y T9 e involucrar a pobladores y organizaciones locales. Queda pendiente validar el mapa a campo, separar bosque de matorral con imágenes de mayor resolución o radar y seguir los cambios de cobertura en el tiempo.
 
