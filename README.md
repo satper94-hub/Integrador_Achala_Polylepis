@@ -1,6 +1,6 @@
 # Coberturas del suelo de la Reserva Hídrica Provincial de Achala y conservación de *Polylepis australis*
 
-Trabajo integrador de la Diplomatura Universitaria en Geomática Aplicada 2026, Instituto de Altos Estudios Espaciales Mario Gulich (UNC–CONAE). Presentado en las II Jornadas de experiencias colaborativas en geomática aplicada.
+Proyecto hecho en Argentina, como trabajo integrador de la Diplomatura Universitaria en Geomática Aplicada 2026 del Instituto de Altos Estudios Espaciales Mario Gulich (UNC–CONAE), Córdoba. Presentado en las II Jornadas de experiencias colaborativas en geomática aplicada.
 
 Autores: David Puerta, Catalina Cacace, Jose Reyes Valera, Jean Carlos Perez y Brisa Galanti.
 
