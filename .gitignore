@@ -1,0 +1,15 @@
+# datos pesados o de terceros
+*.tif
+*.tiff
+*.zip
+data/idecor/
+
+# QGIS / sistema
+*.qgs~
+*.qgz~
+*.aux.xml
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

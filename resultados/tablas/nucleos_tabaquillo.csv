@@ -1,0 +1,11 @@
+nucleo,sector,superficie_ha,lenosa_densa_pct,altitud_media_m,restauracion_asociada_ha,distancia_a_pinos
+T1,Faldeo E centro,8945,93,1854,1126,7.20 km
+T2,Faldeo E centro-sur,2804,92,1830,258,contiguo
+T3,Extremo sur,2632,94,1898,544,0.95 km
+T4,Faldeo E sur,1394,96,1722,280,contiguo
+T5,Noroeste (transicion),1244,20,1579,265,16.4 km
+T6,Faldeo E norte,1035,95,1896,354,contiguo
+T7,Faldeo E norte,1005,89,1864,372,1.02 km
+T8,Extremo suroeste,957,92,1810,374,9.69 km
+T9,Faldeo E centro-sur,884,98,1723,197,contiguo
+T10,Noroeste (transicion),870,6,1582,119,18.3 km
