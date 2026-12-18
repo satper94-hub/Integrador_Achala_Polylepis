@@ -12,15 +12,13 @@ El tabaquillo (*Polylepis australis*) es el árbol de los bosques de altura de C
 
 El mapa tiene una exactitud global de 85,4 % (kappa 0,82). El 72 % del hábitat leñoso de tabaquillo (30 123 ha) se concentra en diez núcleos (T1–T10), hay 9240 ha aptas para restauración y reforestación, y cuatro núcleos lindan con rodales de pino.
 
-El informe completo está en [docs/Integrador_Achala_Polylepis.pdf](docs/Integrador_Achala_Polylepis.pdf).
-
 ## Contenido del repositorio
 
 ```
 gee/clasificacion_rf_achala.js   script de Earth Engine (mosaicos, muestras, RF, validación, exportaciones)
 data/limite_reserva/             límite oficial de la RHPA (shapefile, POSGAR 98 faja 3)
 resultados/tablas/               tablas del informe en CSV
-docs/                            informe en PDF y figura del mapa
+docs/figuras/                    figura del mapa
 ```
 
 ## Cómo correr el script
